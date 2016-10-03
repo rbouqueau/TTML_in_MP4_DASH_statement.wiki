@@ -179,7 +179,7 @@ The following shows two strategies. For the duration where no subtitle content i
 	</head>
 	<body>
 		<div>
-			<p xml:id="subtitle1" region="bottom" begin="00:00:06.000" end="00:00:12.000" style="paragraphStyle">
+			<p xml:id="subtitle1" region="bottom" begin="00:00:10.000" end="00:00:12.000" style="paragraphStyle">
 				<span style="spanStyle">One line Subtitle.</span>
 			</p>
 		</div>
