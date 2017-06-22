@@ -39,7 +39,7 @@ This information could be provided through any kind of file format or media stre
 	</body>
 </tt>
 ```
-The following shows two strategies. For the duration where no subtitle content is active the empty TTML document needs to be send.
+The following shows two strategies. For the duration where no subtitle content is active an empty TTML document may be sent.
 
 ### Strategy 1 (NOT adjusting TTML timings to sample boundaries)
 #### Sample 1 (0-6s)
